@@ -1,0 +1,61 @@
+{
+  "prepared_utc": "2026-11-27T17:08:02+00:00",
+  "sources": {
+    "quotes": {
+      "url": "https://github.com/Johnbrick123/sp500-data/releases/download/data/prices.parquet",
+      "sha256": "841e56d682c18ab868f79a01c36bfd4499393ca17c6b7f5e6e0a7c8f4d10824b",
+      "source_rows": 12311278
+    },
+    "constituents": {
+      "url": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
+      "sha256": "5307d7ebfe868913b59c53463993b4ce4544a9bd031cf9d4fe4f093d743c4995"
+    },
+    "risk_free": {
+      "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Research_Data_Factors_daily_CSV.zip",
+      "sha256": "96c23b88e651cbfff3740a53f8225e59ee39893371e96385a1d8125ec2cd9c89"
+    }
+  },
+  "reference_tickers": 503,
+  "included_tickers": 481,
+  "excluded_tickers": [
+    "ABNB",
+    "APP",
+    "CARR",
+    "CEG",
+    "COIN",
+    "DASH",
+    "EXE",
+    "FDXF",
+    "FERG",
+    "GEHC",
+    "GEV",
+    "HONA",
+    "HOOD",
+    "OTIS",
+    "PLTR",
+    "Q",
+    "RDDT",
+    "SNDK",
+    "SOLV",
+    "SW",
+    "VLTO",
+    "VYLR"
+  ],
+  "base_date": "2019-12-31",
+  "last_date": "2025-12-31",
+  "trading_days_excluding_base": 1508,
+  "quote_rows_including_base_and_spy": 727338,
+  "securities_per_sector": {
+    "Communication Services": 20,
+    "Consumer Discretionary": 45,
+    "Consumer Staples": 32,
+    "Energy": 20,
+    "Financials": 74,
+    "Health Care": 58,
+    "Industrials": 76,
+    "Information Technology": 73,
+    "Materials": 23,
+    "Real Estate": 30,
+    "Utilities": 30
+  }
+}
